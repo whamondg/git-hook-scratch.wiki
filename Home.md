@@ -1,1 +1,1 @@
-Welcome to the git-hook-scratch wiki!
+Github webhooks can be triggered by editing a wiki page.
